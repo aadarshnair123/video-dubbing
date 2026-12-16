@@ -1,0 +1,9 @@
+yt-dlp>=2024.10.0
+faster-whisper>=1.0.3
+edge-tts>=6.1.12
+numpy
+soundfile
+librosa
+tqdm
+# Optional: keep original background music/ambience (--keep-background)
+# demucs
